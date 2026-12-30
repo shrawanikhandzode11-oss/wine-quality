@@ -28,3 +28,9 @@ Accuracy is below the simple guess because the model is tuned to find the rare g
 ![Correlation](chart2_correlation.png)
 ![Confusion matrix](chart3_confusion.png)
 ![Feature importance](chart4_importance.png)
+
+## Web app
+A Streamlit app with live prediction, bulk CSV prediction and model insights.
+
+    pip install -r requirements.txt
+    streamlit run app.py
